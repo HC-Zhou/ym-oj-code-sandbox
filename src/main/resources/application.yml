@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: ym-oj-code-sandbox
+  profiles:
+    active: dev
+server:
+  port: 8090
+codesandbox:
+  header: ${oj.codesandbox.header}
+  secret: ${oj.codesandbox.secret}
